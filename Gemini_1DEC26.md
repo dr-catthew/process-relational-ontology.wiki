@@ -4,7 +4,8 @@ Conversation with Gemini
 Unauthenticated (free model)
 1 December 2026
 
-# Prompt 1: If these (the 10) premises are true, what conclusions can we draw?
+# Prompt 1: If these (the 10) premises are true, what conclusions can we draw? 
+Read the Ten Premises: ([premises.md](https://github.com/dr-catthew/process-relational-ontology/blob/main/premises.md))
 
 ## Gemini Response:
 If these ten premises hold, they form a coherent process-relational ontology—bridging metaphysics, systems theory, semiotics, and complexity science. Several rigorous philosophical, epistemological, and practical conclusions follow directly from this framework:
