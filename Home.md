@@ -10,3 +10,4 @@ Objective: Quickly orient the model in the Ten Premises and the the implications
 
 Objective: AI explores how PRO applies to itself.
 
+Read the Ten Premises: ([premises.md](https://github.com/dr-catthew/process-relational-ontology/blob/main/premises.md))
