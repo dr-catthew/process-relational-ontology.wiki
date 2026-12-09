@@ -1,10 +1,11 @@
 [Gemini](https://gemini.google.com/)
 
 Conversation with Gemini
+* Unauthenticated
+* incognito 
+* free model
 
-Unauthenticated (free model)
-1 December 2026
-Copy/paste
+Date: 1 December 2026
 
 ## Prompt 1: If these (the 10) premises are true, what conclusions can we draw? 
 Read the Ten Premises: ([premises.md](https://github.com/dr-catthew/process-relational-ontology/blob/main/premises.md))
