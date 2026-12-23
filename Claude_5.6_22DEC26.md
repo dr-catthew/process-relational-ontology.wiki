@@ -2,7 +2,8 @@ Conversation with Claude
 
 * Authenticated (new account, memory off)
 * incognito
-* Sonnet 5.6 Medium
+* Sonnet 5.6 Medium (note, the 5.5 model is reviewed here: ([Claude_5.5_22DEC26](https://github.com/dr-catthew/process-relational-ontology/wiki/Claude_5.5_22DEC26))
+
 
 Date: 22 December 2026
 
